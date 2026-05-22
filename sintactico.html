@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Análisis Sintactico</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg, #889bef, #5f6edb);
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+/* TEXTO */
+p{
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* IMAGEN */
+img{
+    width: 500px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+/* VIDEO */
+iframe{
+    display: block;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+/* BOTÓN */
+.btn{
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn:hover{
+    background: black;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Análisis Sintactico</h1>
+
+
+<p>
+El análisis sintactico es la segfunda fase del compilador. 
+Asegura que el código fuente sigue las reglas
+gramaticales del lenguaje de programación.
+Esta fase verifica el uso correcto de
+operadores, palabras clave, paréntesis y sentencias. Si el código no está
+estructurado según las reglas del lenguaje, el analizador de sintaxis
+genera mensajes de error apropiados.
+</p>
+
+<p>
+    • Árbol de análisis sintáctico: Un árbol de análisis es una estructura
+    similar a un árbol que representa la estructura sintáctica del código
+    fuente. Muestra cómo se relacionan los tokens entre sí según las
+    reglas gramaticales. Cada rama del árbol representa una regla de
+    producción del lenguaje, y las hojas representan los tokens.<br>
+    • Árbol sintáctico: Un árbol sintáctico es una versión más abstracta
+    del árbol de análisis sintáctico. Representa la estructura jerárquica
+    del código fuente, pero con menos detalle, centrándose en la
+    estructura sintáctica esencial. Ayuda a entender cómo se relacionan
+    las diferentes partes del código entre sí.
+</p>
+<!-- 🖼 IMAGEN DESPUÉS -->
+<img src="analizador_sintactico.png" alt="Análisis Sintactico">
+
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/r9C-73otxjQ" 
+title="Video análisis sintactico" 
+allowfullscreen>
+</iframe>
+
+<!-- BOTÓN -->
+<a href="index.html">
+    <button class="btn">Regresar</button>
+</a>
+
+</body>
+</html>

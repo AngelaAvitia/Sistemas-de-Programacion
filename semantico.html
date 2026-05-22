@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Análisis Semantico</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg, #889bef, #5f6edb);
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+/* TEXTO */
+p{
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* IMAGEN */
+img{
+    width: 500px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+/* VIDEO */
+iframe{
+    display: block;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+/* BOTÓN */
+.btn{
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn:hover{
+    background: black;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Análisis Semantico</h1>
+
+
+<p>
+    El análisis semántico es la fase del compilador que garantiza que el
+    código fuente tenga un significado lógico. Mientras que el análisis
+    sintáctico comprueba la estructura del programa, el análisis semántico
+    verifica su significado.
+</p>
+
+<p>
+    Verifica que las
+    operaciones realizadas en el programa son lógicamente correctas y
+    siguen las reglas del lenguaje de programación en cuanto a tipos de
+    datos y uso de variables.<br>
+    • Comprobación de tipos: El compilador garantiza que las
+operaciones se realicen sobre tipos de datos compatibles. Por
+ejemplo, intentar añadir una cadena y un entero se marcaría como
+un error porque son tipos incompatibles.<br>
+• Declaración de variable: Comprueba si las variables se declaran
+antes de que se usen. Por ejemplo, usar una variable que no ha sido
+definida anteriormente en el código resultaría en un error
+semántico.
+
+</p>
+<!--  IMAGEN DESPUÉS -->
+<img src="analizador_semantico.png" alt="Análisis Semantico">
+
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/z7tAUJ2PHXM" 
+
+title="Video análisis semantico" 
+allowfullscreen>
+</iframe>
+
+<!-- BOTÓN -->
+<a href="index.html">
+    <button class="btn">Regresar</button>
+</a>
+
+</body>
+</html>

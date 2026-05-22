@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Análisis Léxico</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(135deg, #889bef, #5f6edb);
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+/* TEXTO */
+p{
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: justify;
+    line-height: 1.8;
+}
+
+/* IMAGEN */
+img{
+    width: 500px;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+/* VIDEO */
+iframe{
+    display: block;
+    margin: 30px auto;
+    border-radius: 10px;
+}
+
+/* BOTÓN */
+.btn{
+    background: white;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.btn:hover{
+    background: black;
+    color: white;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Análisis Léxico</h1>
+
+
+<p>
+El análisis léxico es la primera fase del compilador. 
+Básicamente, esta fase convierte el código en pequeñas unidades llamadas tokens. 
+Además, elimina espacios, comentarios y saltos de línea que no aportan significado.
+</p>
+
+<p>
+El analizador léxico escanea el código carácter por carácter y agrupa los caracteres en tokens según las reglas del lenguaje. 
+Estos tokens pueden representar palabras clave, identificadores, constantes, operadores o símbolos de puntuación. 
+Al transformar el código fuente en tokens, el análisis léxico facilita que el compilador entienda y procese el programa en las etapas posteriores de la compilación.
+</p>
+<!--  IMAGEN DESPUÉS -->
+<img src="analizador_lexico.png" alt="Análisis léxico">
+
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/mO8ULCtUQSg" 
+title="Video análisis léxico" 
+allowfullscreen>
+</iframe>
+
+
+<a href="index.html">
+    <button class="btn">Regresar</button>
+</a>
+
+</body>
+</html>

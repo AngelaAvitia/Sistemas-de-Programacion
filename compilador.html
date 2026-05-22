@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Qué es el compilador?</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #889bef, #5f6edb);
+            color: white;
+            text-align: center;
+            padding: 50px;
+            margin: 0;
+        }
+
+        /* TEXTO */
+        p {
+            max-width: 800px;
+            margin: 20px auto;
+            text-align: justify;
+            line-height: 1.8;
+        }
+
+        /* IMAGEN */
+        img {
+            width: 500px;
+            max-width: 100%; /* Evita que se deforme en pantallas chicas */
+            border-radius: 15px;
+            margin: 20px auto;
+            display: block;
+        }
+
+        /* BOTÓN (Convertimos el enlace directamente en el botón) */
+        .btn {
+            display: inline-block;
+            background: white;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 20px;
+            text-decoration: none; /* Quita la línea de enlace */
+            margin-top: 20px;
+            transition: background 0.3s, color 0.3s; /* Suaviza el cambio de color */
+        }
+
+        .btn:hover {
+            background: black;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Compilador</h1>
+
+    <p>
+        Un compilador es un programa de software especializado que se encarga de traducir el código fuente 
+        de un programa escrito en un lenguaje de programación de alto nivel (como lenguajes como C++, Java o Visual Basic) 
+        a un lenguaje de bajo nivel (lenguaje de máquina o código ensamblador) que la computadora pueda comprender y ejecutar directamente.
+    </p>
+    
+    <p>
+        Para entenderlo de forma sencilla: actúa como un traductor humano que toma un libro entero escrito
+        en inglés y lo traduce completo al español para que otra persona lo pueda leer.
+    </p>
+
+    <p>
+        <strong>Diferencia clave: Compilador vs. Intérprete</strong><br>
+        Es muy común confundirlos, pero trabajan de forma distinta:
+    </p>
+    
+    <p>
+        <strong>El Compilador:</strong> Traduce todo el código de golpe y genera un archivo ejecutable independiente 
+        (como un archivo .exe). Una vez compilado, el programa se puede usar las veces que sea sin necesidad de volver a traducir.
+    </p>
+    
+    <p>
+        <strong>El Intérprete:</strong> No genera ningún archivo nuevo; lee el código y lo va traduciendo y ejecutando 
+        línea por línea, al momento (así funciona, por ejemplo, el JavaScript en las páginas web).
+    </p>
+
+    <!-- Imagen de las fases -->
+    <img src="fases del compilador.png" alt="Fases del compilador">
+
+    <!-- Botón de regreso corregido -->
+    <a href="index.html" class="btn">Regresar</a>
+
+</body>
+</html>
